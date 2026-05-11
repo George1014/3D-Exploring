@@ -1,0 +1,16 @@
+html, body, #app {
+  height: 100%;
+  margin: 0;
+}
+
+#app {
+  position: relative;
+  background: #0b0e13;
+}
+
+canvas {
+  display: block;
+  outline: none;
+}
+
+
